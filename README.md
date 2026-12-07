@@ -14,28 +14,29 @@ A modern, responsive, and accessible personal developer portfolio website built 
 - **Contact Form**: Functional contact form with Formspree integration
 - **GitHub Pages Ready**: Deploy for free in minutes
 
-## ðŸ“ Project Structure
-
-```
+## Project Structure
+'''
 portfolio/
-â”‚
-â”œâ”€â”€ index.html          # Main HTML file
-â”œâ”€â”€ css/
-â”‚   â””â”€â”€ style.css       # Complete stylesheet
-â”œâ”€â”€ js/
-â”‚   â””â”€â”€ main.js         # Vanilla JavaScript functionality
-â”œâ”€â”€ images/
-â”‚   â”œâ”€â”€ profile.jpg     # Your profile photo
-â”‚   â”œâ”€â”€ project1.jpg    # Project 1 thumbnail
-â”‚   â”œâ”€â”€ project2.jpg    # Project 2 thumbnail
-â”‚   â”œâ”€â”€ project3.jpg    # Project 3 thumbnail
-â”‚   â””â”€â”€ project4.jpg    # Project 4 thumbnail
-â”œâ”€â”€ assets/
-â”‚   â””â”€â”€ resume.pdf      # Your resume (for download)
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── images/
+│   ├── profile.jpg
+│   ├── project1.jpg
+│   ├── project2.jpg
+│   ├── project3.jpg
+│   └── project4.jpg
+├── assets/
+│   ├── README.md
+│   └── resume.pdf
+└── README.md    # Your resume (for download)
 â””â”€â”€ README.md           # This file
-```
+'''
 
-## ðŸš€ Quick Start
+## Quick Start
 
 ### 1. Clone or Download
 

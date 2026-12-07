@@ -1,10 +1,9 @@
-# Personal Developer Portfolio
+﻿# Personal Developer Portfolio
 
 A modern, responsive, and accessible personal developer portfolio website built with HTML5, CSS3, and vanilla JavaScript. Designed for college placements and professional showcasing.
 
-![Portfolio Preview](images/preview.png)
 
-## 🌟 Features
+## ðŸŒŸ Features
 
 - **Modern Design**: Clean, professional aesthetic with a cohesive color palette
 - **Fully Responsive**: Works perfectly on mobile (360px), tablet (768px), and desktop (1280px+)
@@ -15,28 +14,28 @@ A modern, responsive, and accessible personal developer portfolio website built 
 - **Contact Form**: Functional contact form with Formspree integration
 - **GitHub Pages Ready**: Deploy for free in minutes
 
-## 📁 Project Structure
+## ðŸ“ Project Structure
 
 ```
 portfolio/
-│
-├── index.html          # Main HTML file
-├── css/
-│   └── style.css       # Complete stylesheet
-├── js/
-│   └── main.js         # Vanilla JavaScript functionality
-├── images/
-│   ├── profile.jpg     # Your profile photo
-│   ├── project1.jpg    # Project 1 thumbnail
-│   ├── project2.jpg    # Project 2 thumbnail
-│   ├── project3.jpg    # Project 3 thumbnail
-│   └── project4.jpg    # Project 4 thumbnail
-├── assets/
-│   └── resume.pdf      # Your resume (for download)
-└── README.md           # This file
+â”‚
+â”œâ”€â”€ index.html          # Main HTML file
+â”œâ”€â”€ css/
+â”‚   â””â”€â”€ style.css       # Complete stylesheet
+â”œâ”€â”€ js/
+â”‚   â””â”€â”€ main.js         # Vanilla JavaScript functionality
+â”œâ”€â”€ images/
+â”‚   â”œâ”€â”€ profile.jpg     # Your profile photo
+â”‚   â”œâ”€â”€ project1.jpg    # Project 1 thumbnail
+â”‚   â”œâ”€â”€ project2.jpg    # Project 2 thumbnail
+â”‚   â”œâ”€â”€ project3.jpg    # Project 3 thumbnail
+â”‚   â””â”€â”€ project4.jpg    # Project 4 thumbnail
+â”œâ”€â”€ assets/
+â”‚   â””â”€â”€ resume.pdf      # Your resume (for download)
+â””â”€â”€ README.md           # This file
 ```
 
-## 🚀 Quick Start
+## ðŸš€ Quick Start
 
 ### 1. Clone or Download
 
@@ -86,12 +85,12 @@ python -m http.server 8000
 npx http-server
 
 # Using VS Code Live Server extension
-# Right-click index.html → "Open with Live Server"
+# Right-click index.html â†’ "Open with Live Server"
 ```
 
 Visit `http://localhost:8000` to view your portfolio.
 
-## 🎨 Customization Guide
+## ðŸŽ¨ Customization Guide
 
 ### Colors
 
@@ -160,7 +159,7 @@ Add new skill categories in the Skills section:
 </div>
 ```
 
-## 📧 Contact Form Setup
+## ðŸ“§ Contact Form Setup
 
 The contact form uses [Formspree](https://formspree.io/) for serverless form handling.
 
@@ -185,7 +184,7 @@ If deploying to Netlify, add `data-netlify="true"` to the form:
 <form class="contact__form" name="contact" data-netlify="true" method="POST">
 ```
 
-## 🌐 Deployment to GitHub Pages
+## ðŸŒ Deployment to GitHub Pages
 
 ### Option 1: Automatic (Recommended)
 
@@ -208,7 +207,7 @@ If deploying to Netlify, add `data-netlify="true"` to the form:
 
 3. **Enable GitHub Pages**
    - Go to your repository on GitHub
-   - Click **Settings** → **Pages** (in left sidebar)
+   - Click **Settings** â†’ **Pages** (in left sidebar)
    - Source: **Deploy from a branch**
    - Branch: **main** / **/(root)**
    - Click **Save**
@@ -219,7 +218,7 @@ If deploying to Netlify, add `data-netlify="true"` to the form:
 
 ### Option 2: Custom Domain (Optional)
 
-1. In repository Settings → Pages, add your custom domain
+1. In repository Settings â†’ Pages, add your custom domain
 2. Add a `CNAME` file to your project root:
    ```
    yourdomain.com
@@ -229,7 +228,7 @@ If deploying to Netlify, add `data-netlify="true"` to the form:
    - Name: `www` (or `@` for apex)
    - Value: `[YOUR_USERNAME].github.io`
 
-## ✅ Deployment Checklist
+## âœ… Deployment Checklist
 
 Before deploying, verify:
 
@@ -251,7 +250,7 @@ Before deploying, verify:
 - [ ] Repository is **Public** (required for free GitHub Pages)
 - [ ] GitHub Pages enabled in repository settings
 
-## 🔧 Browser Support
+## ðŸ”§ Browser Support
 
 - Chrome 90+
 - Firefox 88+
@@ -259,20 +258,20 @@ Before deploying, verify:
 - Edge 90+
 - Mobile browsers (iOS Safari, Chrome for Android)
 
-## 📱 Responsive Breakpoints
+## ðŸ“± Responsive Breakpoints
 
 | Device | Width | Layout |
 |--------|-------|--------|
-| Mobile | ≤ 480px | Single column, stacked navigation |
+| Mobile | â‰¤ 480px | Single column, stacked navigation |
 | Mobile Large | 481-768px | Single column, hamburger menu |
 | Tablet | 769-1024px | Two-column grids, condensed spacing |
 | Desktop | 1025-1280px | Full layouts, comfortable spacing |
 | Large Desktop | 1281px+ | Max-width container, generous spacing |
 
-## ♿ Accessibility Features
+## â™¿ Accessibility Features
 
 - Semantic HTML5 elements (`header`, `nav`, `main`, `section`, `footer`, `article`)
-- Proper heading hierarchy (h1 → h2 → h3)
+- Proper heading hierarchy (h1 â†’ h2 â†’ h3)
 - ARIA labels and roles where needed
 - Focus visible states for all interactive elements
 - Keyboard navigation support
@@ -283,7 +282,7 @@ Before deploying, verify:
 - Form labels and validation messages
 - Sufficient color contrast ratios (WCAG AA)
 
-## ⚡ Performance
+## âš¡ Performance
 
 - **No frameworks** - Pure HTML, CSS, JS (~15KB gzipped)
 - **CSS Custom Properties** for efficient theming
@@ -293,18 +292,18 @@ Before deploying, verify:
 - **Optimized SVG placeholders** for development
 - **Efficient animations** using `transform` and `opacity`
 
-## 📄 License
+## ðŸ“„ License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 🙏 Acknowledgments
+## ðŸ™ Acknowledgments
 
 - [Inter Font](https://rsms.me/inter/) by Rasmus Andersson
 - [Font Awesome](https://fontawesome.com/) for icons
 - [Formspree](https://formspree.io/) for contact form backend
 - [GitHub Pages](https://pages.github.com/) for free hosting
 
-## 📞 Support
+## ðŸ“ž Support
 
 If you have questions or need help customizing:
 
@@ -314,6 +313,6 @@ If you have questions or need help customizing:
 
 ---
 
-**Built with ❤️ for developers everywhere**
+**Built with â¤ï¸ for developers everywhere**
 
 *Ready to showcase your work? Deploy today and share your portfolio with the world!*
